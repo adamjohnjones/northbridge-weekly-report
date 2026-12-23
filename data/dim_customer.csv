@@ -1,0 +1,151 @@
+customer_id,customer_name,customer_type,branch_id,city
+1,Hospital Sierra Alto 1,Hospital,4,Sevilla
+2,Hospital Costa Mar 2,Hospital,1,Madrid
+3,Hospital Norte Lucia 3,Hospital,5,Bilbao
+4,Hospital Sierra Puente 4,Hospital,4,Sevilla
+5,Hospital Rio Jardin 5,Hospital,5,Bilbao
+6,Hospital Del Nuevo 6,Hospital,2,Barcelona
+7,Hospital San Puente 7,Hospital,4,Sevilla
+8,Hospital Rio Lucia 8,Hospital,4,Sevilla
+9,Clinic Nuestra Sra. Alto 9,Clinic,1,Madrid
+10,Clinic Santa Jardin 10,Clinic,3,Valencia
+11,Clinic San Lucia 11,Clinic,4,Sevilla
+12,Clinic Santa Jardin 12,Clinic,2,Barcelona
+13,Clinic Sierra Nuevo 13,Clinic,3,Valencia
+14,Clinic Sierra Alto 14,Clinic,1,Madrid
+15,Clinic Norte Alto 15,Clinic,3,Valencia
+16,Clinic Del Mar 16,Clinic,1,Madrid
+17,Clinic Rio Pablo 17,Clinic,1,Madrid
+18,Clinic Norte Lucia 18,Clinic,1,Madrid
+19,Clinic San Puente 19,Clinic,1,Madrid
+20,Clinic Sierra Puente 20,Clinic,3,Valencia
+21,Clinic Sur Real 21,Clinic,2,Barcelona
+22,Clinic Nuestra Sra. Lucia 22,Clinic,2,Barcelona
+23,Clinic Central Valle 23,Clinic,4,Sevilla
+24,Clinic Nuestra Sra. Valle 24,Clinic,5,Bilbao
+25,Clinic Norte Mar 25,Clinic,3,Valencia
+26,Clinic Costa Alto 26,Clinic,4,Sevilla
+27,Clinic Sierra Nuevo 27,Clinic,4,Sevilla
+28,Clinic Costa Jardin 28,Clinic,4,Sevilla
+29,Clinic Rio Jardin 29,Clinic,2,Barcelona
+30,Clinic Central Puente 30,Clinic,4,Sevilla
+31,Clinic San Real 31,Clinic,3,Valencia
+32,Clinic San Nuevo 32,Clinic,5,Bilbao
+33,Clinic Del Nuevo 33,Clinic,3,Valencia
+34,Clinic Del Nuevo 34,Clinic,2,Barcelona
+35,Clinic Santa Marina 35,Clinic,2,Barcelona
+36,Clinic San Nuevo 36,Clinic,4,Sevilla
+37,Clinic Santa Mar 37,Clinic,2,Barcelona
+38,Clinic Nuestra Sra. Valle 38,Clinic,4,Sevilla
+39,Clinic Sierra Alto 39,Clinic,5,Bilbao
+40,Clinic Nuestra Sra. Mar 40,Clinic,3,Valencia
+41,Clinic Costa Puente 41,Clinic,4,Sevilla
+42,Clinic Santa Lucia 42,Clinic,4,Sevilla
+43,Clinic Rio Alto 43,Clinic,2,Barcelona
+44,Clinic San Mar 44,Clinic,4,Sevilla
+45,Clinic Sierra Mar 45,Clinic,4,Sevilla
+46,Clinic Santa Valle 46,Clinic,3,Valencia
+47,Clinic Sur Puente 47,Clinic,5,Bilbao
+48,Clinic Santa Jardin 48,Clinic,2,Barcelona
+49,Pharmacy Rio Pablo 49,Pharmacy,3,Valencia
+50,Pharmacy Costa Jardin 50,Pharmacy,1,Madrid
+51,Pharmacy Sur Lucia 51,Pharmacy,2,Barcelona
+52,Pharmacy Sur Real 52,Pharmacy,3,Valencia
+53,Pharmacy Rio Pablo 53,Pharmacy,2,Barcelona
+54,Pharmacy Rio Mar 54,Pharmacy,5,Bilbao
+55,Pharmacy Del Jardin 55,Pharmacy,3,Valencia
+56,Pharmacy Sierra Pablo 56,Pharmacy,2,Barcelona
+57,Pharmacy Sur Puente 57,Pharmacy,3,Valencia
+58,Pharmacy Del Pablo 58,Pharmacy,3,Valencia
+59,Pharmacy Santa Valle 59,Pharmacy,4,Sevilla
+60,Pharmacy San Marina 60,Pharmacy,5,Bilbao
+61,Pharmacy Nuestra Sra. Nuevo 61,Pharmacy,2,Barcelona
+62,Pharmacy Del Nuevo 62,Pharmacy,5,Bilbao
+63,Pharmacy Sierra Lucia 63,Pharmacy,2,Barcelona
+64,Pharmacy San Mar 64,Pharmacy,5,Bilbao
+65,Pharmacy Nuestra Sra. Alto 65,Pharmacy,2,Barcelona
+66,Pharmacy Santa Marina 66,Pharmacy,2,Barcelona
+67,Pharmacy Del Nuevo 67,Pharmacy,3,Valencia
+68,Pharmacy Costa Marina 68,Pharmacy,2,Barcelona
+69,Pharmacy Sur Pablo 69,Pharmacy,4,Sevilla
+70,Pharmacy Norte Puente 70,Pharmacy,4,Sevilla
+71,Pharmacy Norte Alto 71,Pharmacy,1,Madrid
+72,Pharmacy San Alto 72,Pharmacy,5,Bilbao
+73,Pharmacy San Jardin 73,Pharmacy,1,Madrid
+74,Pharmacy Santa Jardin 74,Pharmacy,4,Sevilla
+75,Pharmacy Santa Pablo 75,Pharmacy,4,Sevilla
+76,Pharmacy Santa Lucia 76,Pharmacy,2,Barcelona
+77,Pharmacy Sur Puente 77,Pharmacy,5,Bilbao
+78,Pharmacy Sur Mar 78,Pharmacy,5,Bilbao
+79,Pharmacy Rio Pablo 79,Pharmacy,5,Bilbao
+80,Pharmacy Sur Valle 80,Pharmacy,1,Madrid
+81,Pharmacy Rio Puente 81,Pharmacy,2,Barcelona
+82,Pharmacy Rio Pablo 82,Pharmacy,4,Sevilla
+83,Pharmacy Costa Puente 83,Pharmacy,3,Valencia
+84,Pharmacy Santa Pablo 84,Pharmacy,4,Sevilla
+85,Pharmacy Rio Pablo 85,Pharmacy,1,Madrid
+86,Pharmacy Nuestra Sra. Alto 86,Pharmacy,3,Valencia
+87,Pharmacy Sur Puente 87,Pharmacy,5,Bilbao
+88,Pharmacy Sierra Real 88,Pharmacy,4,Sevilla
+89,Pharmacy Costa Nuevo 89,Pharmacy,1,Madrid
+90,Pharmacy Central Alto 90,Pharmacy,1,Madrid
+91,Pharmacy Del Pablo 91,Pharmacy,4,Sevilla
+92,Pharmacy Sierra Pablo 92,Pharmacy,5,Bilbao
+93,Pharmacy Del Real 93,Pharmacy,5,Bilbao
+94,Care Home Central Alto 94,Care Home,5,Bilbao
+95,Care Home San Lucia 95,Care Home,3,Valencia
+96,Care Home Sierra Puente 96,Care Home,3,Valencia
+97,Care Home Central Real 97,Care Home,2,Barcelona
+98,Care Home Santa Alto 98,Care Home,1,Madrid
+99,Care Home Norte Puente 99,Care Home,4,Sevilla
+100,Care Home Sierra Nuevo 100,Care Home,3,Valencia
+101,Care Home Nuestra Sra. Lucia 101,Care Home,1,Madrid
+102,Care Home Santa Mar 102,Care Home,1,Madrid
+103,Care Home Norte Nuevo 103,Care Home,4,Sevilla
+104,Care Home Del Alto 104,Care Home,3,Valencia
+105,Care Home Santa Mar 105,Care Home,4,Sevilla
+106,Care Home Norte Alto 106,Care Home,5,Bilbao
+107,Care Home Del Real 107,Care Home,1,Madrid
+108,Care Home San Valle 108,Care Home,1,Madrid
+109,Care Home Nuestra Sra. Mar 109,Care Home,2,Barcelona
+110,Care Home San Jardin 110,Care Home,1,Madrid
+111,Care Home Nuestra Sra. Real 111,Care Home,2,Barcelona
+112,Care Home Sur Alto 112,Care Home,2,Barcelona
+113,Care Home Santa Real 113,Care Home,3,Valencia
+114,Care Home Rio Marina 114,Care Home,1,Madrid
+115,Care Home Sierra Nuevo 115,Care Home,1,Madrid
+116,Care Home Rio Mar 116,Care Home,4,Sevilla
+117,Care Home Sierra Lucia 117,Care Home,1,Madrid
+118,Care Home Norte Puente 118,Care Home,5,Bilbao
+119,Care Home Del Real 119,Care Home,1,Madrid
+120,Care Home Santa Real 120,Care Home,5,Bilbao
+121,Care Home Del Puente 121,Care Home,3,Valencia
+122,Care Home Sur Pablo 122,Care Home,1,Madrid
+123,Care Home Sierra Puente 123,Care Home,2,Barcelona
+124,Dental Practice Del Pablo 124,Dental Practice,2,Barcelona
+125,Dental Practice Nuestra Sra. Nuevo 125,Dental Practice,2,Barcelona
+126,Dental Practice Nuestra Sra. Jardin 126,Dental Practice,1,Madrid
+127,Dental Practice Central Jardin 127,Dental Practice,5,Bilbao
+128,Dental Practice Central Puente 128,Dental Practice,5,Bilbao
+129,Dental Practice Nuestra Sra. Jardin 129,Dental Practice,3,Valencia
+130,Dental Practice Costa Mar 130,Dental Practice,4,Sevilla
+131,Dental Practice Sur Pablo 131,Dental Practice,3,Valencia
+132,Dental Practice San Marina 132,Dental Practice,4,Sevilla
+133,Dental Practice Santa Pablo 133,Dental Practice,3,Valencia
+134,Dental Practice Rio Jardin 134,Dental Practice,5,Bilbao
+135,Dental Practice Norte Nuevo 135,Dental Practice,1,Madrid
+136,Dental Practice Central Jardin 136,Dental Practice,3,Valencia
+137,Dental Practice Norte Pablo 137,Dental Practice,1,Madrid
+138,Dental Practice Santa Alto 138,Dental Practice,3,Valencia
+139,Dental Practice Del Jardin 139,Dental Practice,1,Madrid
+140,Dental Practice Sur Nuevo 140,Dental Practice,5,Bilbao
+141,Dental Practice Costa Real 141,Dental Practice,3,Valencia
+142,Dental Practice Central Marina 142,Dental Practice,3,Valencia
+143,Dental Practice Santa Puente 143,Dental Practice,3,Valencia
+144,Dental Practice Costa Mar 144,Dental Practice,4,Sevilla
+145,Dental Practice Nuestra Sra. Puente 145,Dental Practice,5,Bilbao
+146,Dental Practice Sierra Mar 146,Dental Practice,2,Barcelona
+147,Dental Practice Nuestra Sra. Nuevo 147,Dental Practice,4,Sevilla
+148,Dental Practice Costa Alto 148,Dental Practice,1,Madrid
+149,Dental Practice Nuestra Sra. Alto 149,Dental Practice,3,Valencia
+150,Dental Practice Sur Puente 150,Dental Practice,4,Sevilla
