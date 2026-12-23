@@ -1,5 +1,7 @@
 # Automated weekly sales and margin report
 
+[![tests](https://github.com/adamjohnjones/northbridge-weekly-report/actions/workflows/tests.yml/badge.svg)](https://github.com/adamjohnjones/northbridge-weekly-report/actions/workflows/tests.yml)
+
 Turns a sales export into one checked page every week. Built for **Northbridge Health Supply, a fictional distributor. All data is synthetic.**
 
 ![Weekly report](docs/report.png)
